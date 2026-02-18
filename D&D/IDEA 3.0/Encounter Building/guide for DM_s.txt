@@ -1,0 +1,43 @@
+To use these spreadsheets, please follow the directions below.
+
+1. Count the amount of players you have and open the corresponding spreadsheet. 
+I.E. If i have 4 people sitting at my table, I need to open "4_players_excel.xlsx."
+or if I had 4 people and someone gets up and leaves, I then open "3_players_excel.xlsx"
+
+2. Open "Monster Manual.xlsx"
+
+3. In the players excel sheet from step 1, there are tabs at the bottom that have "Level xx"
+Find the tab that has your average party level. Rounding down will typically be easier on the players,
+rounding up will be harder. I find that the decision on rounding comes from the DM knowing his groups cohesion.
+
+4. Once the appropriate level tab is open, and you have the monster manual spreadsheet open, You'll see 5 different columns.
+These columns have their own use, and will be discussed in greater detail below. 
+For this specific example, we are going to assume we have 4 level 5 players. I therefore open "4_players_excel.xlsx" and go to the tab
+called "Level 5".
+
+5. Once there, I look at what creatures are available depending on the CR. If I look at the excel sheet, 4 level 5 players can handle a CR 8 monster,
+but it would be a deadly fight. Or, my 4 level 5 players can fight a CR 3 creature with varying amounts depending on the difficulty I wish to 
+challenge them with. 1 level 3 creature would be easy for these players, yet 3 level 3 creatures would be a deadly fight. Therefore, it would be best to choose
+2 level 3 creatures if you were trying to figure out how competent your players are.
+
+Note: If you chose to let your party described above fight a CR 0.25 or CR 1/4 creature, 8 creatures would be an easy encounter,
+yet 13 creatures would make the difficulty to be medium. Meaning that you can have between 8 and 13 creatures to have an easy encounter.
+
+6. Once you have the CR of the creature as well as the amount you are going to put in the encounter, step over to the "Monster_manual.xlsx" spreadsheet.
+This spreadsheet can be sorted by varying factors, but should already be sorted by CR from greatest to lowest. Scroll down till you see the matching
+CR's. For the previous example of a CR 3 creature, that would have me looking at row 408 where the CR 3's begin to be listed. From here, you just find a creature 
+that looks fun. Looking at the creatures, Lets say I chose a basilisk as the monster I want my players to fight. I chose 2 CR 3 creatures that I have 
+now decided to be basilisks. It's as easy as that.
+
+
+Notes from Creator:
+For a very average party, you typically want to plan for 2 medium encounters and a hard encounter before letting them take a long rest. Occasionally you can do
+an easy encounter and change the terrain for extra effect(Tucker's Kobolds) if you wish.
+
+You can make encounters on the fly with these spreadsheets, but if you do, i'd advise you to lean to an easier encounter. It's easier to add in another encounter
+than to find a way for your players to revive a companion.
+
+Lastly, these spreadsheets were made using a function in MATLAB that I made. I do not care if you share these spreadsheets, or the link you have with anyone else.
+I simply ask to be given due credit and for you to cite your source if someone asks. :D
+
+Mitch Lautigar
